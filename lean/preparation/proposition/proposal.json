@@ -1,0 +1,113 @@
+{
+  "clauses": [
+    {
+      "excerpt": "every two-dimensional commutative bilinear algebra $A$ over the two-element field $\\mathbb F_2$",
+      "id": "binary-commutative-source",
+      "lean_fragment": "∀ (A : Type u) [AddCommGroup A] [Module (ZMod 2) A]\n    (μ : CFVMinimalEnvelopeF2.Product A),\n    Module.finrank (ZMod 2) A = 2 → (∀ x y, μ x y = μ y x) →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "with a commutative bilinear product and a basis $(e_i)$ such that $e_i e_j=0$ whenever $i\\ne j$",
+      "id": "natural-basis",
+      "lean_fragment": "(∀ x y, ν x y = ν y x) ∧\n    ∃ (ι : Type) (b : Module.Basis ι (ZMod 2) V), ∀ i j, i ≠ j → ν (b i) (b j) = 0",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "an injective multiplicative linear map $f:A\\to E$ such that $E^2\\subseteq f(A)$, where $E^2$ is the linear span of all products in $E$",
+      "id": "envelope-embedding",
+      "lean_fragment": "CFVMinimalEnvelopeF2.IsEvolution ν ∧ Function.Injective f ∧\n    (∀ x y, f (μ x y) = ν (f x) (f y)) ∧\n    Submodule.span (ZMod 2) {p | ∃ x y, ν x y = p} ≤ LinearMap.range f",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Minimum dimension is measured among all such finite-dimensional envelopes of $A$.",
+      "id": "global-minimum",
+      "lean_fragment": "∀ (H : Type z) [AddCommGroup H] [Module (ZMod 2) H] [FiniteDimensional (ZMod 2) H]\n      (ξ : CFVMinimalEnvelopeF2.Product H) (g : A →ₗ[ZMod 2] H),\n      CFVMinimalEnvelopeF2.IsEnvelope μ ξ g → Module.finrank (ZMod 2) E ≤ Module.finrank (ZMod 2) H",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "have a minimum-dimensional evolution envelope?",
+      "id": "minimum-attainment",
+      "lean_fragment": "(∃ (n : ℕ) (ν : CFVMinimalEnvelopeF2.Product (Fin n → ZMod 2))\n        (f : A →ₗ[ZMod 2] (Fin n → ZMod 2)),\n      CFVMinimalEnvelopeF2.IsMinimalEnvelope.{u, 0, z} μ ν f)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "For any two minimum-dimensional envelopes $(E,f)$ and $(G,g)$ of the same $A$",
+      "id": "comparison-domain",
+      "lean_fragment": "CFVMinimalEnvelopeF2.IsMinimalEnvelope.{u, v, z} μ ν f →\n      CFVMinimalEnvelopeF2.IsMinimalEnvelope.{u, w, z} μ ξ g →\n      CFVMinimalEnvelopeF2.EquivalentOver ν ξ f g",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "an $\\mathbb F_2$-linear algebra isomorphism $e:E\\to G$ with $e\\circ f=g$?",
+      "id": "comparison-over-source",
+      "lean_fragment": "∃ e : E ≃ₗ[ZMod 2] G, (∀ x y, e (ν x y) = ξ (e x) (e y)) ∧ ∀ x, e (f x) = g x",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-31b92a98b1ba57f4cbd34c870f450623d013ffc2",
+  "reading": {
+    "en": {
+      "contribution": "A minimum-dimensional envelope exists. For any two minimum envelopes with embeddings f and g, a multiplicative F₂-linear equivalence e satisfies e(f(x)) = g(x) for every source vector x.",
+      "credit": "Costoya, Fernández Ouaridi and Viruel, arXiv:2609.32784v1, §5, Question 5.8, p. 15. Kaygorodov, Martín González and Viruel, arXiv:2610.22248v1, §2.2.6, Question 42, p. 26, restate the uniqueness question in the second interrogative and cite CFV in reference [42]. The two source questions ask about uniqueness up to isomorphism. This entry treats dimension two over F₂ and strengthens the comparison to an isomorphism over the given embeddings. CFV Definition 3.1 and Proposition 3.2 give the envelope condition and identify its minimum with the minimum among evolution embeddings. CFV Theorems 2.1 and 3.5 supply existence and minimum-dimension background. The fixed TrureTuring result supplies the source-preserving uniqueness proof.",
+      "motivation": "Among smallest-dimensional evolution algebras containing a given two-dimensional F₂ algebra, the question is whether the result is unique even with the embeddings specified.",
+      "statement": "Does every two-dimensional commutative bilinear algebra $A$ over the two-element field $\\mathbb F_2$ have a minimum-dimensional evolution envelope? For any two minimum-dimensional envelopes $(E,f)$ and $(G,g)$ of the same $A$, does there exist an $\\mathbb F_2$-linear algebra isomorphism $e:E\\to G$ with $e\\circ f=g$?\n\nThis is the two-dimensional $\\mathbb F_2$ case of Costoya–Fernández Ouaridi–Viruel Question 5.8 and the equivalent uniqueness clause of Kaygorodov–Martín González–Viruel Question 42. The target asks for uniqueness up to an isomorphism over the specified source embeddings.",
+      "title": "Unique minimum evolution envelopes in dimension two over F₂ (Costoya–Fernández Ouaridi–Viruel, Question 5.8)"
+    },
+    "zh": {
+      "contribution": "每个二维 F₂ 交换双线性代数都有最小维演化包络。任意两个最小包络之间存在保持乘法的 F₂ 线性同构 e，且对每个源向量 x 都有 e(f(x)) = g(x)。",
+      "credit": "Costoya、Fernández Ouaridi 与 Viruel 在 arXiv:2609.32784v1 第 15 页第 5.8 问提出同构意义下的唯一性。Kaygorodov、Martín González 与 Viruel 在 arXiv:2610.22248v1 第 26 页第 42 问的第二问句重述并引用原题。原文提供包络定义、存在性及最小维数结果。固定 TrureTuring 提交 ae730907a652f2aa2eabd563a82c9a38e038b9d3 给出二维 F₂ 上保持指定嵌入的唯一性证明。",
+      "motivation": "在容纳给定二维二元域代数的演化包络中，本题考察维数最小时，保持指定嵌入的同构是否足以比较任意两个包络。",
+      "statement": "二元域 $\\mathbb F_2$ 上每个二维交换双线性代数 $A$ 是否都有最小维的演化包络？对同一个 $A$ 的任意两个最小维演化包络 $(E,f)$ 和 $(G,g)$，是否存在 $\\mathbb F_2$-线性代数同构 $e:E\\to G$，满足 $e\\circ f=g$？\n\n本题是 Costoya、Fernández Ouaridi 与 Viruel 第 5.8 问在二维 $\\mathbb F_2$ 上的情形，也是 Kaygorodov、Martín González 与 Viruel 第 42 问中等价的唯一性子问在这一范围内的表述。这里的唯一性精确到保持两个指定源嵌入的同构。",
+      "title": "二元域 F₂ 上二维代数的最小演化包络唯一性（Costoya、Fernández Ouaridi 与 Viruel，第 5.8 问）"
+    }
+  },
+  "repository": "lean4human/L4H-20261208-023517-C9AD-CFVMinimalEvolutionEnvelopeF2",
+  "review_scope": {
+    "boundary_cases": "Injectivity gives dimension at least two. The three-coordinate construction gives dimension at most three. Infinite-dimensional carriers cannot improve a finite minimum. If the source is evolution, the identity envelope attains dimension two.",
+    "correspondence": {
+      "conclusion": "A minimum-dimensional envelope exists. For any two minimum envelopes with embeddings f and g, a multiplicative F₂-linear equivalence e satisfies e(f(x)) = g(x) for every source vector x.",
+      "correspondence": "ZMod 2 represents F₂, and the curried linear map represents a bilinear product. A finite carrier admits a finite basis indexed by a type in universe zero, and arbitrary finite competitors can be transported to Fin n → ZMod 2. The target compares dimensions and requires e to intertwine the two actual maps pointwise. Forgetting that equation gives the isomorphism in the source question.",
+      "definitions": "An evolution algebra has a natural basis with zero mixed products. An envelope is such an algebra with an injective multiplicative linear map whose range contains the span of all target products. The envelope minimum is measured by vector-space dimension.",
+      "hypotheses": "The source has finrank two and a commutative bilinear product. The target and every competitor satisfy the envelope conditions, and each compared pair is minimum-dimensional over the same source.",
+      "reviewer": "site-review-aDBwLxv2N1OANppQQTWXi7mVDPS9d935scfnAoHzKOQ",
+      "scope": "The two source questions ask about uniqueness up to isomorphism. This entry treats dimension two over F₂ and strengthens the comparison to an isomorphism over the given embeddings. CFV Definition 3.1 and Proposition 3.2 give the envelope condition and identify its minimum with the minimum among evolution embeddings. CFV Theorems 2.1 and 3.5 supply existence and minimum-dimension background. The fixed TrureTuring result supplies the source-preserving uniqueness proof.",
+      "source_statement": "Costoya, Fernández Ouaridi and Viruel, arXiv:2609.32784v1, §5, Question 5.8, p. 15. Kaygorodov, Martín González and Viruel, arXiv:2610.22248v1, §2.2.6, Question 42, p. 26, restate the uniqueness question in the second interrogative and cite CFV in reference [42]."
+    },
+    "dependencies": "The frozen target uses Mathlib's ZMod, linear maps and equivalences, submodule span, bases and finrank. The separately checked adapter invokes TrureTuring F2MinimalEnvelope.result at ae730907a652f2aa2eabd563a82c9a38e038b9d3.",
+    "domains": "The statement ranges over every two-dimensional F₂ vector space with a commutative bilinear product. For each fixed source, envelope carriers and competitors range over finite-dimensional F₂ vector spaces with their own products and specified source embeddings.",
+    "nonvacuity": "The zero bilinear product on F₂² gives a dimension-two identity envelope. The construction x ↦ (x₀, x₁, x₀+x₁) on an arbitrary source basis supplies a finite envelope for every allowed source product.",
+    "preparer": "site-publication-31b92a98b1ba57f4cbd34c870f450623d013ffc2",
+    "reviewer": "site-review-aDBwLxv2N1OANppQQTWXi7mVDPS9d935scfnAoHzKOQ",
+    "source_sha256": "3bf87e5a3bb7408d718167d161d411f73c4267b89f43b7eb7ccd41da87649518",
+    "target_digest": "8ca71b531eb3c0dcd865f662ac93206dc24f42a68b145a23aa9f9ea013b08b32"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Cristina Costoya",
+      "Amir Fernández Ouaridi",
+      "Antonio Viruel"
+    ],
+    "locator": "arXiv:2609.32784v1, §5, Question 5.8, p. 15. Repeated in arXiv:2610.22248v1, §2.2.6, Question 42, p. 26, second interrogative (uniqueness). Both locators are used for the two-dimensional F₂ case.",
+    "path": "README.md",
+    "prior_credit": "Costoya, Fernández Ouaridi and Viruel pose the uniqueness question and supply the envelope definition, existence and minimum-dimension results (Definition 3.1, Proposition 3.2 and Theorem 3.5). Their Remark 5.7 exhibits nonisomorphic minimum envelopes for the complex dual numbers. Kaygorodov, Martín González and Viruel restate the uniqueness question as the second clause of Question 42 and credit CFV Question 5.8. TrureTuring's F2MinimalEnvelope.result at ae730907a652f2aa2eabd563a82c9a38e038b9d3 proves existence and source-preserving uniqueness in dimension two over F₂.",
+    "revision": "31b92a98b1ba57f4cbd34c870f450623d013ffc2",
+    "sha256": "3bf87e5a3bb7408d718167d161d411f73c4267b89f43b7eb7ccd41da87649518"
+  },
+  "source_digest": "3bf87e5a3bb7408d718167d161d411f73c4267b89f43b7eb7ccd41da87649518",
+  "sources": {
+    "README.md": {
+      "sha256": "3bf87e5a3bb7408d718167d161d411f73c4267b89f43b7eb7ccd41da87649518"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Algebra.Field.ZMod\nimport Mathlib.LinearAlgebra.BilinearMap\nimport Mathlib.LinearAlgebra.FiniteDimensional.Basic\n\nuniverse u v w z\n\nabbrev CFVMinimalEnvelopeF2.Product (V : Type*) [AddCommGroup V] [Module (ZMod 2) V] :=\n  V →ₗ[ZMod 2] V →ₗ[ZMod 2] V\n\n/-- An evolution product is commutative and has a basis with vanishing mixed products. -/\ndef CFVMinimalEnvelopeF2.IsEvolution {V : Type*} [AddCommGroup V] [Module (ZMod 2) V]\n    (ν : CFVMinimalEnvelopeF2.Product V) : Prop :=\n  (∀ x y, ν x y = ν y x) ∧\n    ∃ (ι : Type) (b : Module.Basis ι (ZMod 2) V), ∀ i j, i ≠ j → ν (b i) (b j) = 0\n\n/-- The embedding is injective and multiplicative, and its image contains the product span. -/\ndef CFVMinimalEnvelopeF2.IsEnvelope\n    {A : Type u} [AddCommGroup A] [Module (ZMod 2) A]\n    {E : Type v} [AddCommGroup E] [Module (ZMod 2) E]\n    (μ : CFVMinimalEnvelopeF2.Product A) (ν : CFVMinimalEnvelopeF2.Product E)\n    (f : A →ₗ[ZMod 2] E) : Prop :=\n  CFVMinimalEnvelopeF2.IsEvolution ν ∧ Function.Injective f ∧\n    (∀ x y, f (μ x y) = ν (f x) (f y)) ∧\n    Submodule.span (ZMod 2) {p | ∃ x y, ν x y = p} ≤ LinearMap.range f\n\n/-- Minimum dimension is taken among all finite-dimensional evolution envelopes. -/\ndef CFVMinimalEnvelopeF2.IsMinimalEnvelope\n    {A : Type u} [AddCommGroup A] [Module (ZMod 2) A]\n    {E : Type v} [AddCommGroup E] [Module (ZMod 2) E] [FiniteDimensional (ZMod 2) E]\n    (μ : CFVMinimalEnvelopeF2.Product A) (ν : CFVMinimalEnvelopeF2.Product E)\n    (f : A →ₗ[ZMod 2] E) : Prop :=\n  CFVMinimalEnvelopeF2.IsEnvelope μ ν f ∧\n    ∀ (H : Type z) [AddCommGroup H] [Module (ZMod 2) H] [FiniteDimensional (ZMod 2) H]\n      (ξ : CFVMinimalEnvelopeF2.Product H) (g : A →ₗ[ZMod 2] H),\n      CFVMinimalEnvelopeF2.IsEnvelope μ ξ g → Module.finrank (ZMod 2) E ≤ Module.finrank (ZMod 2) H\n\n/-- The multiplicative linear equivalence intertwines the specified source embeddings. -/\ndef CFVMinimalEnvelopeF2.EquivalentOver\n    {A : Type u} [AddCommGroup A] [Module (ZMod 2) A]\n    {E : Type v} [AddCommGroup E] [Module (ZMod 2) E]\n    {G : Type w} [AddCommGroup G] [Module (ZMod 2) G]\n    (ν : CFVMinimalEnvelopeF2.Product E) (ξ : CFVMinimalEnvelopeF2.Product G)\n    (f : A →ₗ[ZMod 2] E) (g : A →ₗ[ZMod 2] G) : Prop :=\n  ∃ e : E ≃ₗ[ZMod 2] G, (∀ x y, e (ν x y) = ξ (e x) (e y)) ∧ ∀ x, e (f x) = g x\n\n/-- CFV Question 5.8 and KMV Question 42, uniqueness clause, in dimension two over F₂. -/\ndef wishpool_target_prop : Prop :=\n  ∀ (A : Type u) [AddCommGroup A] [Module (ZMod 2) A]\n    (μ : CFVMinimalEnvelopeF2.Product A),\n    Module.finrank (ZMod 2) A = 2 → (∀ x y, μ x y = μ y x) →\n    (∃ (n : ℕ) (ν : CFVMinimalEnvelopeF2.Product (Fin n → ZMod 2))\n        (f : A →ₗ[ZMod 2] (Fin n → ZMod 2)),\n      CFVMinimalEnvelopeF2.IsMinimalEnvelope.{u, 0, z} μ ν f) ∧\n    ∀ (E : Type v) [AddCommGroup E] [Module (ZMod 2) E] [FiniteDimensional (ZMod 2) E]\n      (G : Type w) [AddCommGroup G] [Module (ZMod 2) G] [FiniteDimensional (ZMod 2) G]\n      (ν : CFVMinimalEnvelopeF2.Product E) (ξ : CFVMinimalEnvelopeF2.Product G)\n      (f : A →ₗ[ZMod 2] E) (g : A →ₗ[ZMod 2] G),\n      CFVMinimalEnvelopeF2.IsMinimalEnvelope.{u, v, z} μ ν f →\n      CFVMinimalEnvelopeF2.IsMinimalEnvelope.{u, w, z} μ ξ g →\n      CFVMinimalEnvelopeF2.EquivalentOver ν ξ f g\n",
+    "state": "preparing",
+    "target_digest": "8ca71b531eb3c0dcd865f662ac93206dc24f42a68b145a23aa9f9ea013b08b32"
+  },
+  "target_id": "proposition"
+}

@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Injectivity gives dimension at least two. The three-coordinate construction gives dimension at most three. Infinite-dimensional carriers cannot improve a finite minimum. If the source is evolution, the identity envelope attains dimension two.",
+      "clause": "binary-commutative-source",
+      "conclusion": "A minimum-dimensional envelope exists. For any two minimum envelopes with embeddings f and g, a multiplicative F₂-linear equivalence e satisfies e(f(x)) = g(x) for every source vector x.",
+      "definitions": "An evolution algebra has a natural basis with zero mixed products. An envelope is such an algebra with an injective multiplicative linear map whose range contains the span of all target products. The envelope minimum is measured by vector-space dimension.",
+      "dependencies": "The frozen target uses Mathlib's ZMod, linear maps and equivalences, submodule span, bases and finrank. The separately checked adapter invokes TrureTuring F2MinimalEnvelope.result at ae730907a652f2aa2eabd563a82c9a38e038b9d3.",
+      "hypotheses": "A is an arbitrary two-dimensional ZMod 2 module with a commutative bilinear product. The data admit both nonassociative and nonunital products.",
+      "nonvacuity": "The zero bilinear product on F₂² gives a dimension-two identity envelope. The construction x ↦ (x₀, x₁, x₀+x₁) on an arbitrary source basis supplies a finite envelope for every allowed source product.",
+      "quantifiers": "The statement ranges over every two-dimensional F₂ vector space with a commutative bilinear product. For each fixed source, envelope carriers and competitors range over finite-dimensional F₂ vector spaces with their own products and specified source embeddings.",
+      "scope_and_credit": "The two source questions ask about uniqueness up to isomorphism. This entry treats dimension two over F₂ and strengthens the comparison to an isomorphism over the given embeddings. CFV Definition 3.1 and Proposition 3.2 give the envelope condition and identify its minimum with the minimum among evolution embeddings. CFV Theorems 2.1 and 3.5 supply existence and minimum-dimension background. The fixed TrureTuring result supplies the source-preserving uniqueness proof.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Injectivity gives dimension at least two. The three-coordinate construction gives dimension at most three. Infinite-dimensional carriers cannot improve a finite minimum. If the source is evolution, the identity envelope attains dimension two.",
+      "clause": "natural-basis",
+      "conclusion": "A minimum-dimensional envelope exists. For any two minimum envelopes with embeddings f and g, a multiplicative F₂-linear equivalence e satisfies e(f(x)) = g(x) for every source vector x.",
+      "definitions": "A natural basis has zero products on distinct basis vectors. On finite-dimensional targets it can be indexed in universe zero by reindexing via Fin.",
+      "dependencies": "The frozen target uses Mathlib's ZMod, linear maps and equivalences, submodule span, bases and finrank. The separately checked adapter invokes TrureTuring F2MinimalEnvelope.result at ae730907a652f2aa2eabd563a82c9a38e038b9d3.",
+      "hypotheses": "The source has finrank two and a commutative bilinear product. The target and every competitor satisfy the envelope conditions, and each compared pair is minimum-dimensional over the same source.",
+      "nonvacuity": "The zero bilinear product on F₂² gives a dimension-two identity envelope. The construction x ↦ (x₀, x₁, x₀+x₁) on an arbitrary source basis supplies a finite envelope for every allowed source product.",
+      "quantifiers": "The statement ranges over every two-dimensional F₂ vector space with a commutative bilinear product. For each fixed source, envelope carriers and competitors range over finite-dimensional F₂ vector spaces with their own products and specified source embeddings.",
+      "scope_and_credit": "The two source questions ask about uniqueness up to isomorphism. This entry treats dimension two over F₂ and strengthens the comparison to an isomorphism over the given embeddings. CFV Definition 3.1 and Proposition 3.2 give the envelope condition and identify its minimum with the minimum among evolution embeddings. CFV Theorems 2.1 and 3.5 supply existence and minimum-dimension background. The fixed TrureTuring result supplies the source-preserving uniqueness proof.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Injectivity gives dimension at least two. The three-coordinate construction gives dimension at most three. Infinite-dimensional carriers cannot improve a finite minimum. If the source is evolution, the identity envelope attains dimension two.",
+      "clause": "envelope-embedding",
+      "conclusion": "A minimum-dimensional envelope exists. For any two minimum envelopes with embeddings f and g, a multiplicative F₂-linear equivalence e satisfies e(f(x)) = g(x) for every source vector x.",
+      "definitions": "Function.Injective and the homomorphism equation impose algebra monomorphisms. The span of all products lies in the range of the actual embedding, as in CFV Definition 3.1.",
+      "dependencies": "The frozen target uses Mathlib's ZMod, linear maps and equivalences, submodule span, bases and finrank. The separately checked adapter invokes TrureTuring F2MinimalEnvelope.result at ae730907a652f2aa2eabd563a82c9a38e038b9d3.",
+      "hypotheses": "The source has finrank two and a commutative bilinear product. The target and every competitor satisfy the envelope conditions, and each compared pair is minimum-dimensional over the same source.",
+      "nonvacuity": "The zero bilinear product on F₂² gives a dimension-two identity envelope. The construction x ↦ (x₀, x₁, x₀+x₁) on an arbitrary source basis supplies a finite envelope for every allowed source product.",
+      "quantifiers": "The statement ranges over every two-dimensional F₂ vector space with a commutative bilinear product. For each fixed source, envelope carriers and competitors range over finite-dimensional F₂ vector spaces with their own products and specified source embeddings.",
+      "scope_and_credit": "The two source questions ask about uniqueness up to isomorphism. This entry treats dimension two over F₂ and strengthens the comparison to an isomorphism over the given embeddings. CFV Definition 3.1 and Proposition 3.2 give the envelope condition and identify its minimum with the minimum among evolution embeddings. CFV Theorems 2.1 and 3.5 supply existence and minimum-dimension background. The fixed TrureTuring result supplies the source-preserving uniqueness proof.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Injectivity gives dimension at least two. The three-coordinate construction gives dimension at most three. Infinite-dimensional carriers cannot improve a finite minimum. If the source is evolution, the identity envelope attains dimension two.",
+      "clause": "global-minimum",
+      "conclusion": "A minimum-dimensional envelope exists. For any two minimum envelopes with embeddings f and g, a multiplicative F₂-linear equivalence e satisfies e(f(x)) = g(x) for every source vector x.",
+      "definitions": "An evolution algebra has a natural basis with zero mixed products. An envelope is such an algebra with an injective multiplicative linear map whose range contains the span of all target products. The envelope minimum is measured by vector-space dimension.",
+      "dependencies": "The frozen target uses Mathlib's ZMod, linear maps and equivalences, submodule span, bases and finrank. The separately checked adapter invokes TrureTuring F2MinimalEnvelope.result at ae730907a652f2aa2eabd563a82c9a38e038b9d3.",
+      "hypotheses": "The source has finrank two and a commutative bilinear product. The target and every competitor satisfy the envelope conditions, and each compared pair is minimum-dimensional over the same source.",
+      "nonvacuity": "The zero bilinear product on F₂² gives a dimension-two identity envelope. The construction x ↦ (x₀, x₁, x₀+x₁) on an arbitrary source basis supplies a finite envelope for every allowed source product.",
+      "quantifiers": "Every finite-dimensional competitor H is tested with every product and embedding that satisfy the envelope conditions for the same A and μ.",
+      "scope_and_credit": "The two source questions ask about uniqueness up to isomorphism. This entry treats dimension two over F₂ and strengthens the comparison to an isomorphism over the given embeddings. CFV Definition 3.1 and Proposition 3.2 give the envelope condition and identify its minimum with the minimum among evolution embeddings. CFV Theorems 2.1 and 3.5 supply existence and minimum-dimension background. The fixed TrureTuring result supplies the source-preserving uniqueness proof.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Injectivity gives dimension at least two. The three-coordinate construction gives dimension at most three. Infinite-dimensional carriers cannot improve a finite minimum. If the source is evolution, the identity envelope attains dimension two.",
+      "clause": "minimum-attainment",
+      "conclusion": "The existential clause produces a genuine minimum envelope, presented on an n-dimensional F₂ coordinate space. Linear transport preserves admissibility and dimension.",
+      "definitions": "An evolution algebra has a natural basis with zero mixed products. An envelope is such an algebra with an injective multiplicative linear map whose range contains the span of all target products. The envelope minimum is measured by vector-space dimension.",
+      "dependencies": "The frozen target uses Mathlib's ZMod, linear maps and equivalences, submodule span, bases and finrank. The separately checked adapter invokes TrureTuring F2MinimalEnvelope.result at ae730907a652f2aa2eabd563a82c9a38e038b9d3.",
+      "hypotheses": "The source has finrank two and a commutative bilinear product. The target and every competitor satisfy the envelope conditions, and each compared pair is minimum-dimensional over the same source.",
+      "nonvacuity": "The zero bilinear product on F₂² gives a dimension-two identity envelope. The construction x ↦ (x₀, x₁, x₀+x₁) on an arbitrary source basis supplies a finite envelope for every allowed source product.",
+      "quantifiers": "The statement ranges over every two-dimensional F₂ vector space with a commutative bilinear product. For each fixed source, envelope carriers and competitors range over finite-dimensional F₂ vector spaces with their own products and specified source embeddings.",
+      "scope_and_credit": "The two source questions ask about uniqueness up to isomorphism. This entry treats dimension two over F₂ and strengthens the comparison to an isomorphism over the given embeddings. CFV Definition 3.1 and Proposition 3.2 give the envelope condition and identify its minimum with the minimum among evolution embeddings. CFV Theorems 2.1 and 3.5 supply existence and minimum-dimension background. The fixed TrureTuring result supplies the source-preserving uniqueness proof.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Injectivity gives dimension at least two. The three-coordinate construction gives dimension at most three. Infinite-dimensional carriers cannot improve a finite minimum. If the source is evolution, the identity envelope attains dimension two.",
+      "clause": "comparison-domain",
+      "conclusion": "A minimum-dimensional envelope exists. For any two minimum envelopes with embeddings f and g, a multiplicative F₂-linear equivalence e satisfies e(f(x)) = g(x) for every source vector x.",
+      "definitions": "An evolution algebra has a natural basis with zero mixed products. An envelope is such an algebra with an injective multiplicative linear map whose range contains the span of all target products. The envelope minimum is measured by vector-space dimension.",
+      "dependencies": "The frozen target uses Mathlib's ZMod, linear maps and equivalences, submodule span, bases and finrank. The separately checked adapter invokes TrureTuring F2MinimalEnvelope.result at ae730907a652f2aa2eabd563a82c9a38e038b9d3.",
+      "hypotheses": "The source has finrank two and a commutative bilinear product. The target and every competitor satisfy the envelope conditions, and each compared pair is minimum-dimensional over the same source.",
+      "nonvacuity": "The zero bilinear product on F₂² gives a dimension-two identity envelope. The construction x ↦ (x₀, x₁, x₀+x₁) on an arbitrary source basis supplies a finite envelope for every allowed source product.",
+      "quantifiers": "The two arbitrary finite-dimensional envelope carriers may be in independent Lean universes. Both minimum premises use the same product μ on A and the respective specified embeddings f and g.",
+      "scope_and_credit": "The two source questions ask about uniqueness up to isomorphism. This entry treats dimension two over F₂ and strengthens the comparison to an isomorphism over the given embeddings. CFV Definition 3.1 and Proposition 3.2 give the envelope condition and identify its minimum with the minimum among evolution embeddings. CFV Theorems 2.1 and 3.5 supply existence and minimum-dimension background. The fixed TrureTuring result supplies the source-preserving uniqueness proof.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Injectivity gives dimension at least two. The three-coordinate construction gives dimension at most three. Infinite-dimensional carriers cannot improve a finite minimum. If the source is evolution, the identity envelope attains dimension two.",
+      "clause": "comparison-over-source",
+      "conclusion": "The output is a linear bijection preserving all target products. Its composite with f equals g pointwise on the shared source. This is uniqueness of the envelope class over A and asks for existence of a comparison isomorphism.",
+      "definitions": "An evolution algebra has a natural basis with zero mixed products. An envelope is such an algebra with an injective multiplicative linear map whose range contains the span of all target products. The envelope minimum is measured by vector-space dimension.",
+      "dependencies": "The frozen target uses Mathlib's ZMod, linear maps and equivalences, submodule span, bases and finrank. The separately checked adapter invokes TrureTuring F2MinimalEnvelope.result at ae730907a652f2aa2eabd563a82c9a38e038b9d3.",
+      "hypotheses": "The source has finrank two and a commutative bilinear product. The target and every competitor satisfy the envelope conditions, and each compared pair is minimum-dimensional over the same source.",
+      "nonvacuity": "The zero bilinear product on F₂² gives a dimension-two identity envelope. The construction x ↦ (x₀, x₁, x₀+x₁) on an arbitrary source basis supplies a finite envelope for every allowed source product.",
+      "quantifiers": "The statement ranges over every two-dimensional F₂ vector space with a commutative bilinear product. For each fixed source, envelope carriers and competitors range over finite-dimensional F₂ vector spaces with their own products and specified source embeddings.",
+      "scope_and_credit": "The two source questions ask about uniqueness up to isomorphism. This entry treats dimension two over F₂ and strengthens the comparison to an isomorphism over the given embeddings. CFV Definition 3.1 and Proposition 3.2 give the envelope condition and identify its minimum with the minimum among evolution embeddings. CFV Theorems 2.1 and 3.5 supply existence and minimum-dimension background. The fixed TrureTuring result supplies the source-preserving uniqueness proof.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "093e92e633e0c441826c98f6ac5db21eaa89a7963fff245b634352930c3ee2bc",
+  "repository": "lean4human/L4H-20261208-023517-C9AD-CFVMinimalEvolutionEnvelopeF2",
+  "reviewer_operation": "site-review-aDBwLxv2N1OANppQQTWXi7mVDPS9d935scfnAoHzKOQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The seven anchors cover the frozen input class, both natural-basis and embedded-product conditions, the global finite-dimensional minimum, its attainment, the universal comparison domain and both equations for the isomorphism over the source. CFV Definition 3.1 supplies the envelope definition and Proposition 3.2 justifies taking the minimum within it. CFV Question 5.8 and the second interrogative of KMV Question 42 locate the uniqueness question. The frozen text explicitly specializes the field and dimension and requires the stronger source-preserving relation proved by the fixed later Lean declaration. The first and third interrogatives of KMV Question 42 concern upper-bound attainment and infinite-dimensional embeddings, respectively.",
+  "source_digest": "3bf87e5a3bb7408d718167d161d411f73c4267b89f43b7eb7ccd41da87649518",
+  "target_id": "proposition"
+}
