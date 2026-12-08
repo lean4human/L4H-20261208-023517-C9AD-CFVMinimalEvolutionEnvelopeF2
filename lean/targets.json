@@ -9,5 +9,35 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-023517-C9AD-CFVMinimalEvolutionEnvelopeF2",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Does every two-dimensional commutative bilinear algebra $A$ over the two-element field $\\mathbb F_2$ have a minimum-dimensional evolution envelope? For any two minimum-dimensional envelopes $(E,f)$ and $(G,g)$ of the same $A$, does there exist an $\\mathbb F_2$-linear algebra isomorphism $e:E\\to G$ with $e\\circ f=g$?\n\nThis is the two-dimensional $\\mathbb F_2$ case of Costoya–Fernández Ouaridi–Viruel Question 5.8 and the equivalent uniqueness clause of Kaygorodov–Martín González–Viruel Question 42. The target asks for uniqueness up to an isomorphism over the specified source embeddings.",
+          "title": "Unique minimum evolution envelopes in dimension two over F₂ (Costoya–Fernández Ouaridi–Viruel, Question 5.8)",
+          "value": "The question asks when the commutative product and a specified embedding determine the minimum-dimensional evolution algebra up to isomorphism over the source. Over F₂ in dimension two, there are exactly three nonzero source linear forms."
+        },
+        "zh": {
+          "statement": "二元域 $\\mathbb F_2$ 上每个二维交换双线性代数 $A$ 是否都有最小维的演化包络？对同一个 $A$ 的任意两个最小维演化包络 $(E,f)$ 和 $(G,g)$，是否存在 $\\mathbb F_2$-线性代数同构 $e:E\\to G$，满足 $e\\circ f=g$？\n\n本题是 Costoya、Fernández Ouaridi 与 Viruel 第 5.8 问在二维 $\\mathbb F_2$ 上的情形，也是 Kaygorodov、Martín González 与 Viruel 第 42 问中等价的唯一性子问在这一范围内的表述。这里的唯一性精确到保持两个指定源嵌入的同构。",
+          "title": "二元域 F₂ 上二维代数的最小演化包络唯一性（Costoya、Fernández Ouaridi 与 Viruel，第 5.8 问）",
+          "value": "本题考察最小维演化包络在保持指定源嵌入的同构下是否唯一。二维二元域向量空间的对偶空间恰有三个非零线性形式。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Cristina Costoya",
+          "Amir Fernández Ouaridi",
+          "Antonio Viruel"
+        ],
+        "locator": "arXiv:2609.32784v1, §5, Question 5.8, p. 15. Repeated in arXiv:2610.22248v1, §2.2.6, Question 42, p. 26, second interrogative (uniqueness). Both locators are used for the two-dimensional F₂ case.",
+        "path": "README.md",
+        "prior_credit": "Costoya, Fernández Ouaridi and Viruel pose the uniqueness question and supply the envelope definition, existence and minimum-dimension results (Definition 3.1, Proposition 3.2 and Theorem 3.5). Their Remark 5.7 exhibits nonisomorphic minimum envelopes for the complex dual numbers. Kaygorodov, Martín González and Viruel restate the uniqueness question as the second clause of Question 42 and credit CFV Question 5.8. TrureTuring's F2MinimalEnvelope.result at ae730907a652f2aa2eabd563a82c9a38e038b9d3 proves existence and source-preserving uniqueness in dimension two over F₂.",
+        "revision": "31b92a98b1ba57f4cbd34c870f450623d013ffc2",
+        "sha256": "3bf87e5a3bb7408d718167d161d411f73c4267b89f43b7eb7ccd41da87649518"
+      },
+      "state": "preparing",
+      "target_digest": "8ca71b531eb3c0dcd865f662ac93206dc24f42a68b145a23aa9f9ea013b08b32"
+    }
+  }
 }
